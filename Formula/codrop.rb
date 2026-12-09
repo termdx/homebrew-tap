@@ -1,21 +1,21 @@
 class Codrop < Formula
   desc "Codrop live-sync daemon: watch a folder and sync changes to peers over iroh."
   homepage "https://github.com/termdx/Codrop"
-  version "0.1.2"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/termdx/Codrop/releases/download/v0.1.2/codrop-aarch64-apple-darwin.tar.xz"
-      sha256 "62a4a5f61716f1ca456514bfdc1b302d0128c43f4ea3fcdde548729412a9523c"
+      url "https://github.com/termdx/Codrop/releases/download/v0.2.0/codrop-aarch64-apple-darwin.tar.xz"
+      sha256 "9ed4e5c1a7657138485d59983194e8aed8bb83e6c27a559a26209c316edca9f8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/termdx/Codrop/releases/download/v0.1.2/codrop-x86_64-apple-darwin.tar.xz"
-      sha256 "c6cbac7cb096fe3af12ce9b7b7fc7edc2f5dfbb5766980e0f2160346df04402f"
+      url "https://github.com/termdx/Codrop/releases/download/v0.2.0/codrop-x86_64-apple-darwin.tar.xz"
+      sha256 "216fc8e674d3d8beeddb32669637c5c2534fdbec57bc6e136f837d5ac95351ce"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/termdx/Codrop/releases/download/v0.1.2/codrop-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6b5961b271bbf25add6b1edf049f5604226175a425498211cd38ad59deb6fb97"
+      url "https://github.com/termdx/Codrop/releases/download/v0.2.0/codrop-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2442d44ab97bf3075f1bfb1f987bc1c78f55d3b2299cdf2e8e6663f5210efcc8"
     end
   end
   license "MIT"
